@@ -1,0 +1,12 @@
+name: Rails runtime JS control
+description: Plain JavaScript action with no dependencies, used as a lab control.
+inputs:
+  marker:
+    description: Marker echoed to the log and output.
+    required: true
+outputs:
+  marker:
+    description: The marker input.
+runs:
+  using: node20
+  main: index.js
